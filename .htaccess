@@ -1,0 +1,22 @@
+RewriteEngine On
+
+# www -> non-www
+RewriteCond %{HTTP_HOST} ^www\.maxscheduler\.com$ [NC]
+RewriteRule ^(.*)$ https://maxscheduler.com/$1 [R=301,L]
+
+# Restore these pages if possible. Otherwise 301 to the closest live page:
+Redirect 301 /Machine-Scheduling-Software.php https://maxscheduler.com/features.php
+Redirect 301 /Machine-Scheduling.php https://maxscheduler.com/features.php
+Redirect 301 /QuickBooks-Scheduler.php https://maxscheduler.com/features.php
+Redirect 301 /Capacity-Planning-Software.php https://maxscheduler.com/features.php
+Redirect 301 /Planning-Software.php https://maxscheduler.com/features.php
+Redirect 301 /Scheduling-Software.php https://maxscheduler.com/
+Redirect 301 /Job-Tracking-Software.php https://maxscheduler.com/features.php
+Redirect 301 /Warehouse-Receiving-Scheduling-Software.php https://maxscheduler.com/use-cases.php
+Redirect 301 /Delivery-Planning-Software.php https://maxscheduler.com/use-cases.php
+Redirect 301 /Print-Scheduling-EFI-Radius-Monarch-Pace.php https://maxscheduler.com/use-cases.php
+Redirect 301 /Wallboard-Scheduling.php https://maxscheduler.com/benefits.php
+Redirect 301 /Manufacturing-Scheduling-Case-Study.php https://maxscheduler.com/use-cases.php
+Redirect 301 /Google-Sheets-Scheduler.php https://maxscheduler.com/features.php
+Redirect 301 /Industrial-Scheduling-Software-Zapier-Integration.php https://maxscheduler.com/features.php
+Redirect 301 /Scheduling-Videos-Data-Import.php https://maxscheduler.com/videos.php
