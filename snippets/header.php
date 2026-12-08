@@ -25,7 +25,7 @@
 
 <nav class="navbar navbar-expand-lg navbar-dark nav-custom fixed-top">
     <div class="container">
-        <a class="navbar-brand" href="index.php">
+        <a class="navbar-brand" href="/">
             <span class="brand-max">Max</span><span class="brand-scheduler"> Scheduler</span>
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -33,7 +33,7 @@
         </button>
         <div class="collapse navbar-collapse" id="navbarNav">
             <ul class="navbar-nav ms-auto me-3">
-                <li class="nav-item"><a class="nav-link <?php echo (basename($_SERVER['PHP_SELF'])=='index.php')?'active':''; ?>" href="index.php">Home</a></li>
+                <li class="nav-item"><a class="nav-link <?php echo (basename($_SERVER['PHP_SELF'])=='index.php')?'active':''; ?>" href="/">Home</a></li>
                 <li class="nav-item"><a class="nav-link <?php echo (basename($_SERVER['PHP_SELF'])=='benefits.php')?'active':''; ?>" href="benefits.php">Benefits</a></li>
                 <li class="nav-item"><a class="nav-link <?php echo (basename($_SERVER['PHP_SELF'])=='features.php')?'active':''; ?>" href="features.php">Features</a></li>
                 <li class="nav-item"><a class="nav-link <?php echo (basename($_SERVER['PHP_SELF'])=='videos.php')?'active':''; ?>" href="videos.php">Videos</a></li>
