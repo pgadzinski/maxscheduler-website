@@ -1,5 +1,5 @@
 <?php
-$page_title = "Manufacturing Software Education: Building Your Own Enterprise Software";
+$page_title = "Building Your Own Manufacturing Software";
 $page_description = "Why building custom enterprise software is harder and more expensive than most businesses expect.";
 $canonical_url = "https://maxscheduler.com/video-edu-build-your-own.php";
 include './snippets/header.php';
