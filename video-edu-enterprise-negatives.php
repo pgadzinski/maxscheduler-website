@@ -1,5 +1,5 @@
 <?php
-$page_title = "Manufacturing Software Education: Negatives of Enterprise Software";
+$page_title = "Enterprise Manufacturing Software Drawbacks";
 $page_description = "The real costs and challenges of enterprise software implementations that vendors do not always tell you.";
 $canonical_url = "https://maxscheduler.com/video-edu-enterprise-negatives.php";
 include './snippets/header.php';
