@@ -1,5 +1,5 @@
 <?php
-$page_title = "Manufacturing Software Education: Types of Scheduling";
+$page_title = "Types of Manufacturing Scheduling";
 $page_description = "The different types of manufacturing scheduling and which approach is right for your business.";
 $canonical_url = "https://maxscheduler.com/video-edu-types-scheduling.php";
 include './snippets/header.php';
