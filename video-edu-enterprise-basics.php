@@ -1,5 +1,5 @@
 <?php
-$page_title = "Manufacturing Software Education: Enterprise Basics";
+$page_title = "Enterprise Manufacturing Software Basics";
 $page_description = "What enterprise software is, and why it does not always fit the needs of small and mid-sized manufacturers.";
 $canonical_url = "https://maxscheduler.com/video-edu-enterprise-basics.php";
 include './snippets/header.php';
