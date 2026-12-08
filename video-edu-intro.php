@@ -1,5 +1,5 @@
 <?php
-$page_title = "Manufacturing Software Education: Introduction";
+$page_title = "Intro to Manufacturing Software";
 $page_description = "Series introduction — what challenges manufacturers and printers face with software systems.";
 $canonical_url = "https://maxscheduler.com/video-edu-intro.php";
 include './snippets/header.php';
