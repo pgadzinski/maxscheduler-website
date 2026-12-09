@@ -662,3 +662,20 @@ body {
     .page-hero h1 { font-size: 2rem; }
     .cta-section h2 { font-size: 1.8rem; }
 }
+
+/* ─── SUBJECT PAGES (related-topic links, FAQ) ─── */
+a.industry-pill { transition: background-color 0.2s, color 0.2s; }
+a.industry-pill:hover { background-color: var(--orange); color: var(--white); }
+
+.topic-text { color: #475569; font-size: 1.05rem; line-height: 1.8; }
+.topic-list { color: #475569; line-height: 2.2; padding-left: 1.2rem; }
+
+.faq-item {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px 28px;
+    margin-bottom: 16px;
+}
+.faq-item h5 { color: var(--navy); font-weight: 700; margin-bottom: 8px; }
+.faq-item p { color: #475569; line-height: 1.7; margin-bottom: 0; }
